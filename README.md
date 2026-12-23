@@ -28,11 +28,11 @@ No image generator, no downloaded models, no sign-up. It all runs on your comput
 
 Mac, Linux or Git Bash:
 ```bash
-git clone https://github.com/ensdomain/cartoon-host-skill ~/.claude/skills/cartoon-host
+git clone https://github.com/wickmakes/cartoon-host-skill ~/.claude/skills/cartoon-host
 ```
 Windows PowerShell:
 ```powershell
-git clone https://github.com/ensdomain/cartoon-host-skill "$HOME\.claude\skills\cartoon-host"
+git clone https://github.com/wickmakes/cartoon-host-skill "$HOME\.claude\skills\cartoon-host"
 ```
 Then open Claude Code in an empty folder and say:
 
