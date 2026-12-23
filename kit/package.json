@@ -2,7 +2,7 @@
   "name": "cartoon-host-kit",
   "private": true,
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": { "node": ">=22" },
   "scripts": {
     "check": "node tools/check.mjs",

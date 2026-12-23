@@ -1,6 +1,6 @@
 # Cartoon Host
 
-**Type one sentence. Get your own 3D cartoon character that talks.** A free skill for [Claude Code](https://claude.com/claude-code), from the channel **Wick Makes**.
+**Type one sentence. Get your own 3D cartoon character that talks.** A free skill for [Claude Code](https://claude.com/claude-code), from the YouTube channel [**Wick Makes**](https://www.youtube.com/@wickmakes).
 
 ![Pekoe, the example character](docs/hello.gif)
 
@@ -55,4 +55,11 @@ Tested on Windows 10 with Edge. It is written for Mac and Linux too, but hasn't 
 
 ## Licence
 
-MIT: use it, change it, sell what you make with it. "Made with Wick Makes" in your description is a kind thing to do, not a condition. Wick himself is not in here and isn't covered by this licence. He's taken. Make yours.
+**Free to use. Not for sale.**
+
+- Use it, change it, and share it for free, with credit to Wick Makes.
+- Don't sell it: not the package, not a changed version, not inside a course, bundle or paid community.
+- The characters and videos **you** make with it are yours, and you can earn from them.
+- Wick himself is not in here. He's taken. Make yours.
+
+The full text is in [LICENSE](LICENSE).
